@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5; display: flex; justify-content: center; align-items: center; min-height: 100vh;">
+
+<div style="background-color: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 100%; max-width: 400px;">
+    
+    <!-- Login Form -->
+    <div id="loginForm">
+        <h2 style="text-align: center; color: #333; margin-bottom: 30px;">Login to Your Account</h2>
+        
+        <form>
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Email</label>
+                <input type="email" placeholder="Enter your email" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Password</label>
+                <input type="password" placeholder="Enter your password" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <button type="submit" 
+                    style="width: 100%; padding: 12px; background-color: #007bff; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; font-weight: bold;">
+                Login
+            </button>
+        </form>
+        
+        <p style="text-align: center; margin-top: 20px; color: #666;">
+            Don't have an account? 
+            <a href="#" onclick="showSignup()" style="color: #007bff; text-decoration: none; font-weight: bold;">Sign up here</a>
+        </p>
+    </div>
+    
+    <!-- Signup Form (Hidden by default) -->
+    <div id="signupForm" style="display: none;">
+        <h2 style="text-align: center; color: #333; margin-bottom: 30px;">Create New Account</h2>
+        
+        <form>
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Full Name</label>
+                <input type="text" placeholder="Enter your full name" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Email</label>
+                <input type="email" placeholder="Enter your email" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Password</label>
+                <input type="password" placeholder="Create a password" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 5px; color: #555; font-weight: bold;">Confirm Password</label>
+                <input type="password" placeholder="Confirm your password" required 
+                       style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; box-sizing: border-box;">
+            </div>
+            
+            <button type="submit" 
+                    style="width: 100%; padding: 12px; background-color: #28a745; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; font-weight: bold;">
+                Sign Up
+            </button>
+        </form>
+        
+        <p style="text-align: center; margin-top: 20px; color: #666;">
+            Already have an account? 
+            <a href="#" onclick="showLogin()" style="color: #007bff; text-decoration: none; font-weight: bold;">Login here</a>
+        </p>
+    </div>
+</div>
+
+<script>
+    function showSignup() {
+        document.getElementById('loginForm').style.display = 'none';
+        document.getElementById('signupForm').style.display = 'block';
+    }
+    
+    function showLogin() {
+        document.getElementById('signupForm').style.display = 'none';
+        document.getElementById('loginForm').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
